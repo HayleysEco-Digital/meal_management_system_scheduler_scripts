@@ -1,0 +1,3 @@
+tbl_meal_allocations_id,employee_id,employee_name,date,meal_type,pay_category,status,created_at,created_by
+2,1,Admin,2025-11-24,Lunch,Free Meal,Recieved,2025-11-24 10:38:36.012522,"Admin"
+3,1,Admin,2025-11-24,Dinner,Free Meal,Recieved,2025-11-24 10:38:36.016030,"Admin"

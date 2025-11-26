@@ -1,0 +1,4 @@
+tbl_meal_allocations_id,employee_id,employee_name,date,meal_type,pay_category,status,created_at,created_by
+8,1,Admin,2025-11-27,Breakfast,Half Paid,Ordered,2025-11-25,"Admin"
+9,1,Admin,2025-11-27,Lunch,Half Paid,Ordered,2025-11-25,"Admin"
+10,1,Admin,2025-11-27,Dinner,Half Paid,Ordered,2025-11-25,"Admin"
